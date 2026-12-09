@@ -22,8 +22,9 @@ layout back when you camp, so whichever screen you quit on hijacks the next.
 
 ## Running it
 
-- **`EQLayoutSync.exe`** (in `dist\` after a build): single file, nothing to
-  install. It is not code-signed, so Windows 11 machines with **Smart App
+- **`EQLayoutSync.exe`**: single file, nothing to install. Download it from
+  the [Releases page](https://github.com/kristofferpierce-ops/eq-layout-sync/releases/latest)
+  (or build it yourself with `build.cmd`; it lands in `dist\`). It is not code-signed, so Windows 11 machines with **Smart App
   Control** turned on refuse to run it ("An Application Control policy has
   blocked this file"), and SmartScreen may warn once on others. Signing the
   exe with a code-signing certificate fixes both; until then use the next
