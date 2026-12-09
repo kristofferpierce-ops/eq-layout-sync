@@ -1,0 +1,12 @@
+# your own data (setups, backups, settings) - not part of the program
+profiles/
+config.json
+state.json
+eqlayout-cli.log
+
+# build output
+.build-venv/
+build/
+dist/
+*.spec
+__pycache__/
